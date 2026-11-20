@@ -1168,7 +1168,7 @@ body.has-fs #mic{bottom:84px}
           <h1 class="greet" id="greet">سلام!</h1>
         </div>
         <div style="display:flex;gap:8px;align-items:center">
-          <span class="ver" style="font-size:10px;color:var(--muted)">نسخه‌ی ۸٫۰</span><span class="sync" id="sync"><span class="dot"></span><span id="sync-t">در حال بارگذاری</span></span>
+          <span class="ver" style="font-size:10px;color:var(--muted)">نسخه‌ی ۸٫۱</span><span class="sync" id="sync"><span class="dot"></span><span id="sync-t">در حال بارگذاری</span></span>
           <button class="icon-btn" id="btn-search" aria-label="جست‌وجو در همه‌جا"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
           <button class="icon-btn" id="btn-settings" aria-label="تنظیمات"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
         </div>
@@ -1953,7 +1953,7 @@ const fmtT = t => { const j=jOf(t); return `${FA(j.d)} ${MONTHS[j.m-1]} ${FA(j.y
 /* داده‌ها */
 
 /* ================= برچسب‌های حال‌وهوا ================= */
-const MOOD0 = [["hk","حال‌خوب‌کن","g"],["ar","آرام‌بخش","g"],["en","انگیزه‌بخش","w"],["el","الهام‌بخش","w"],["fk","فکربرانگیز","b"],["am","آموزنده","b"],["gi","گیرا","p"],["kh","خوش‌خوان","p"],["tl","تلخ","r"],["gh","غمگین","r"],["sb","سبک","g"],["dv","دوباره می‌روم سراغش","b"]];
+const MOOD0 = [["hk","حال‌خوب‌کن","g"],["ar","آرام‌بخش","g"],["en","انگیزه‌بخش","w"],["el","الهام‌بخش","w"],["fk","فکربرانگیز","b"],["am","آموزنده","b"],["gi","گیرا","p"],["kh","خوش‌خوان","p"],["tl","تلخ","r"],["gh","غمگین","r"],["sb","سبک","g"],["dv","دوباره می‌روم سراغش","b"],["pb","پربار","w"],["om","عمیق","b"]];
 const MOOD_MAX = 3, MOOD_ALL = 20;
 function moodX(){ try{ const x = JSON.parse(prefs().moodx || "{}") || {}; return {r:x.r||{}, a:Array.isArray(x.a)?x.a:[]}; }catch(e){ return {r:{}, a:[]}; } }
 function moodDefs(kind){
@@ -1998,7 +1998,7 @@ function openMoodEdit(){
 function bkLast(){ try{ return localStorage.getItem("lifeos-lastbk") || ""; }catch(e){ return ""; } }
 function bkDays(){ const t = Date.parse(bkLast()); return isNaN(t) ? -1 : Math.floor((Date.now() - t) / 86400000); }
 function bkText(){ const d = bkDays(); return d < 0 ? "هنوز پشتیبان فایل نگرفته‌ای." : d === 0 ? "آخرین پشتیبان: امروز" : "آخرین پشتیبان: " + FA(d) + " روز پیش"; }
-function bkJSON(){ return JSON.stringify({app:"lifeos", schema:1, version:"8.0", date:new Date().toISOString(), data:S}); }
+function bkJSON(){ return JSON.stringify({app:"lifeos", schema:1, version:"8.1", date:new Date().toISOString(), data:S}); }
 function bkName(){ return "lifeos-" + todayStr() + ".json"; }
 function bkMark(){ try{ localStorage.setItem("lifeos-lastbk", new Date().toISOString()); }catch(e){} }
 function bkDownload(){
@@ -3291,7 +3291,7 @@ document.addEventListener("keydown", ev => {
 
 /* ---------- استیکرهای تقویم ---------- */
 const STK = [["🎂","تولد","#F6C9D6"],["🎉","جشن","#F7DDA0"],["🎁","هدیه","#F3C0C8"],["💐","گل","#F2C4DC"],["💍","سالگرد","#E9D5F2"],["❤️","عشق","#F5B8BF"],["👨‍👩‍👧","خانواده","#F7D3A8"],["🥂","مهمانی","#F5E1A4"],
-["✈️","سفر","#C4DDF3"],["🏖️","ساحل","#F8E3A8"],["⛰️","طبیعت","#C6E2C8"],["🚗","جاده","#CBD8E8"],["🏕️","کمپ","#CDE5C2"],["🎬","فیلم","#D9CBEF"],
+["✈️","سفر","#C4DDF3"],["🌴","مرخصی","#BFE6D0"],["🏠","کار در خانه","#D7E4CF"],["🏖️","ساحل","#F8E3A8"],["⛰️","طبیعت","#C6E2C8"],["🚗","جاده","#CBD8E8"],["🏕️","کمپ","#CDE5C2"],["🎬","فیلم","#D9CBEF"],
 ["💊","دارو","#C9E5E1"],["🩺","دکتر","#C6E3EE"],["🏋️","ورزش","#D5E6C0"],["🧘","آرامش","#DCD0F0"],["💧","آب","#C2E0F5"],["🛌","استراحت","#CFD6F0"],
 ["📌","مهم","#F7C9C0"],["💼","کار","#D6D2C4"],["📚","مطالعه","#E3D3B8"],["🎓","امتحان","#D3DCF3"],["📝","نوشتن","#F3E6B0"],["💡","ایده","#F8EBA0"],
 ["☕","قهوه","#E5D0BC"],["🍰","شیرینی","#F6D3DC"],["🍕","بیرون","#F7DDB4"],["🛒","خرید","#D2E6C8"],["🍳","آشپزی","#F8E0B0"],
