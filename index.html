@@ -315,7 +315,7 @@ input[type=range]{width:100%;accent-color:var(--sage)}
 .ent::before{content:"";position:absolute;inset-inline-start:-23px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:2px solid var(--sage)}
 .ent .eh{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
 .ent .eh svg{width:20px;height:20px;color:var(--sage-strong)}
-.ent p{margin:0;white-space:pre-wrap;line-height:1.9}
+.ent p,.ent .rtp{margin:0;white-space:pre-wrap;line-height:1.9}
 .quotes{display:grid;gap:12px}
 @media(min-width:900px){.quotes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .q{background:var(--surface-2);border-radius:14px;padding:14px 16px;border-inline-start:3px solid var(--sage);display:grid;gap:8px}
@@ -441,6 +441,22 @@ input[type=range]{width:100%;accent-color:var(--sage)}
 .sess{gap:0}
 .sitem{padding:9px 0;border-bottom:1px dashed var(--line)}
 .sitem:last-child{border-bottom:0}
+.rtw{display:grid;gap:0}.rtw .rte{min-height:110px;border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--surface);line-height:1.95;outline:0}
+.rtw .rte:focus{border-color:var(--sage)}.rtw .rte:empty:before{content:attr(data-ph);color:var(--muted)}
+.prose ul,.ch-note ul,.snote ul,.why ul,.ent ul{margin:4px 0;padding-inline-start:20px}
+.sx-m{font-size:11.5px;font-weight:800;color:var(--sage-strong,var(--ink));background:var(--sage-tint,var(--surface-2));border-radius:999px;display:inline-block;justify-self:start;padding:3px 12px;margin:12px 0 8px}
+.sx-m:first-child{margin-top:2px}
+.sx{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:8px;overflow:hidden}
+.sx-h{display:flex;align-items:center;gap:10px;padding:9px 10px;cursor:pointer}
+.sx-n{width:40px;height:40px;border-radius:11px;background:var(--sage-tint,var(--surface-2));color:var(--sage-strong,var(--ink));display:grid;place-items:center;align-content:center;flex:none;line-height:1.1}
+.sx-n b{font-size:14px}.sx-n i{font-style:normal;font-size:8.5px;opacity:.8}
+.sx.open .sx-n{background:var(--sage);color:#fff}
+.sx-m2{flex:1;min-width:0;display:grid;gap:1px}.sx-t{font-weight:800;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sx-s{font-size:11px;color:var(--muted)}
+.sx-c{color:var(--muted);font-size:14px;transition:transform .15s}.sx.open .sx-c{transform:rotate(180deg)}
+.sx-p{padding:0 12px 10px;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sx.open .sx-p{display:none}.sx-b{display:none;border-top:1px dashed var(--line);padding:8px 12px 12px}.sx.open .sx-b{display:block}
+.sx-b .snote{margin-top:0}
+
 .snote{font-size:13.5px;line-height:1.95;color:var(--ink);opacity:.88;padding-inline-start:4px;margin-top:6px;white-space:pre-wrap;overflow-wrap:anywhere}
 .sess-more{justify-self:start;margin-top:10px;margin-inline-end:8px}
 .serif{font-family:var(--serif);font-size:16px;line-height:2.1}
@@ -683,7 +699,7 @@ body.cook-theme{background:var(--bg);min-height:100vh}
 .kxcard{text-align:right;color:var(--ink);cursor:pointer;display:grid;gap:4px;padding:14px;font:inherit}
 .kxcard b{font-family:var(--serif);font-size:16px}
 .kxpaper{background-color:var(--paper);background-image:repeating-linear-gradient(0deg,transparent 0 31px,var(--kline) 31px 32px)}
-.kxtext{font-family:var(--serif);font-size:14.5px;line-height:2;white-space:pre-wrap}
+.kxtext ul{margin:4px 0;padding-inline-start:20px}.kxtext{font-family:var(--serif);font-size:14.5px;line-height:2;white-space:pre-wrap}
 .kxh{font-size:12px;font-weight:700;color:var(--sage);margin:12px 0 2px}
 .kxrun{width:100%;text-align:right;color:var(--ink);border:0;border-top:1px solid var(--line);background:none;padding:10px 2px;display:grid;gap:2px;cursor:pointer;font:inherit}
 .kxrun:first-child{border-top:0}
@@ -1168,7 +1184,7 @@ body.has-fs #mic{bottom:84px}
           <h1 class="greet" id="greet">سلام!</h1>
         </div>
         <div style="display:flex;gap:8px;align-items:center">
-          <span class="ver" style="font-size:10px;color:var(--muted)">نسخه‌ی ۸٫۱</span><span class="sync" id="sync"><span class="dot"></span><span id="sync-t">در حال بارگذاری</span></span>
+          <span class="ver" style="font-size:10px;color:var(--muted)">نسخه‌ی ۸٫۲</span><span class="sync" id="sync"><span class="dot"></span><span id="sync-t">در حال بارگذاری</span></span>
           <button class="icon-btn" id="btn-search" aria-label="جست‌وجو در همه‌جا"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
           <button class="icon-btn" id="btn-settings" aria-label="تنظیمات"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
         </div>
@@ -1998,7 +2014,7 @@ function openMoodEdit(){
 function bkLast(){ try{ return localStorage.getItem("lifeos-lastbk") || ""; }catch(e){ return ""; } }
 function bkDays(){ const t = Date.parse(bkLast()); return isNaN(t) ? -1 : Math.floor((Date.now() - t) / 86400000); }
 function bkText(){ const d = bkDays(); return d < 0 ? "هنوز پشتیبان فایل نگرفته‌ای." : d === 0 ? "آخرین پشتیبان: امروز" : "آخرین پشتیبان: " + FA(d) + " روز پیش"; }
-function bkJSON(){ return JSON.stringify({app:"lifeos", schema:1, version:"8.1", date:new Date().toISOString(), data:S}); }
+function bkJSON(){ return JSON.stringify({app:"lifeos", schema:1, version:"8.2", date:new Date().toISOString(), data:S}); }
 function bkName(){ return "lifeos-" + todayStr() + ".json"; }
 function bkMark(){ try{ localStorage.setItem("lifeos-lastbk", new Date().toISOString()); }catch(e){} }
 function bkDownload(){
@@ -2019,9 +2035,9 @@ const gsN = t => String(t||"").split("ي").join("ی").split("ك").join("ک").spl
 const gsD = t => String(t).split("").map(c => "0123456789".indexOf(c) >= 0 ? "۰۱۲۳۴۵۶۷۸۹".charAt("0123456789".indexOf(c)) : c).join("");
 function gsIndex(){
   const out = [], bt = id => { const b = books().find(z => z.id===id); return b ? b.title : ""; };
-  books().forEach(b => out.push({g:"کتابخانه", id:b.id, act:"book", t:b.title, x:[b.author, b.translator, b.summary, b.shelves, tagsOf(b).join(" ")].join(" "), sub:({book:"کتاب",podcast:"پادکست",film:"فیلم",series:"سریال"})[b.kind||"book"] || "کتاب"}));
-  notes().forEach(n => out.push({g:"یادداشت و جمله‌ی کتاب‌ها", id:n.bookId, act:"book", t:"", x:rtPlain(n.text) + " " + (n.why||""), sub:bt(n.bookId)}));
-  sessions().forEach(z => out.push({g:"جلسه‌ها", id:z.bookId, act:"book", t:epT(z), x:epN(z), sub:bt(z.bookId) + " · " + gsD(z.date)}));
+  books().forEach(b => out.push({g:"کتابخانه", id:b.id, act:"book", t:b.title, x:[b.author, b.translator, rtPlain(b.summary), rtPlain(b.apply), b.shelves, tagsOf(b).join(" ")].join(" "), sub:({book:"کتاب",podcast:"پادکست",film:"فیلم",series:"سریال"})[b.kind||"book"] || "کتاب"}));
+  notes().forEach(n => out.push({g:"یادداشت و جمله‌ی کتاب‌ها", id:n.bookId, act:"book", t:"", x:rtPlain(n.text) + " " + rtPlain(n.why), sub:bt(n.bookId)}));
+  sessions().forEach(z => out.push({g:"جلسه‌ها", id:z.bookId, act:"book", t:epT(z), x:rtPlain(epN(z)), sub:bt(z.bookId) + " · " + gsD(z.date)}));
   knotes().forEach(n => out.push({g:"نت‌ها", id:n.id, act:"kn", t:n.title||"", x:rtPlain(n.text) + " " + knItems(n).map(i => i.t).join(" ") + " " + knLabels(n).join(" "), sub:"نت"}));
   journals().forEach(j => out.push({g:"دفترچه‌ی روزانه", id:j.date, act:"jr", t:"", x:rtPlain(j.text) + " " + knItems(j).map(i => i.t).join(" "), sub:"دفترچه · " + gsD(j.date)}));
   return out.filter(r => (r.t + r.x).trim());
@@ -2189,6 +2205,34 @@ function sproutSVG(ratio, size){
   return `<svg viewBox="0 0 64 64" width="${size}" height="${size}" aria-hidden="true"><ellipse cx="32" cy="58" rx="22" ry="3.5" fill="var(--h0)"/>${stage>0?`<path d="M32 ${base}V${top}" stroke="var(--sage-strong)" stroke-width="2.5" stroke-linecap="round"/>`:`<ellipse cx="32" cy="55" rx="4" ry="2.6" fill="var(--sand-ink)"/>`}${lv}${bloom}</svg>`;
 }
 const ctTitle = t => String(t||"").split("(").join(" (").split("  ").join(" ").trim();
+
+function rtBox(id, val, ph, minh){
+  return `<div class="rtw">${RT_BAR}<div class="kn-ta rte" id="${id}" contenteditable="true" spellcheck="false" autocorrect="off" autocapitalize="off" enterkeyhint="enter" data-ph="${esc(ph||"")}" style="min-height:${minh||110}px">${rtHTML(val)}</div></div>`;
+}
+const sxOpen = new Set();
+const jMonthKey = d => { const p = parseJ(d); return p && p.y && p.m ? p.y + "-" + p.m : ""; };
+function sessListHTML(b, st, u){
+  const lim = sessShow[b.id] || 6, all = st.ss, show = all.slice(0, lim), few = all.length <= 3, ep = isEp(b), cnt = {};
+  all.forEach(z => { const k = jMonthKey(z.date); cnt[k] = (cnt[k] || 0) + 1; });
+  let last = null, out = "";
+  show.forEach(z => {
+    const mk = jMonthKey(z.date), p = parseJ(z.date), to = num(z.to), from = num(z.from), mins = num(z.minutes);
+    if(mk !== last){ last = mk; out += `<div class="sx-m">${p && p.m ? MONTHS[p.m-1] + " " + FA(p.y) : "بدون تاریخ"} · ${FA(cnt[mk])} جلسه</div>`; }
+    const title = ep ? (epT(z) || (to - from > 1 ? `${u} ${FA(from+1)} تا ${FA(to)}` : `${u} ${FA(to)}`)) : `ص ${FA(from)} تا ${FA(to)}`;
+    const sub = (z.date ? fmtJ(z.date) : "—") + (ep && epT(z) && to ? " · " + u + " " + FA(to) : "") + (mins ? " · " + FA(mins) + " دقیقه" : "");
+    const pv = rtPlain(epN(z)).split("\n").filter(Boolean)[0] || "", open = few || sxOpen.has(z.id);
+    out += `<div class="sx ${open?"open":""}"><div class="sx-h" data-sxt="${z.id}" role="button" tabindex="0" aria-expanded="${open}"><span class="sx-n"><b>${ep ? FA(to) : FA(Math.max(0, to - from))}</b><i>${ep ? u : "صفحه"}</i></span><span class="sx-m2"><span class="sx-t">${esc(title)}</span><span class="sx-s">${sub}</span></span><button class="mini" data-editsess="${z.id}" aria-label="ویرایش جلسه">${PENCIL}</button><span class="sx-c" aria-hidden="true">⌄</span></div>${pv ? `<div class="sx-p">${esc(pv.slice(0, 90))}</div>` : ""}${epN(z) ? `<div class="sx-b"><div class="snote">${rtHTML(epN(z))}</div></div>` : ""}</div>`;
+  });
+  return `<div class="sess">${out}${all.length > lim ? `<button type="button" class="ghost sess-more" data-sessmore="${b.id}">نمایش ${FA(Math.min(20, all.length - lim))} جلسه‌ی بعدی · ${FA(all.length - lim)} مانده</button>` : ""}${lim > 6 ? `<button type="button" class="ghost sess-more" data-sessless="${b.id}">فقط ۶ جلسه‌ی آخر</button>` : ""}</div>`;
+}
+document.addEventListener("click", e => {
+  const h = e.target.closest("[data-sxt]"); if(!h || e.target.closest("[data-editsess]")) return;
+  const x = h.parentNode, on = !x.classList.contains("open");
+  x.classList.toggle("open", on); h.setAttribute("aria-expanded", on ? "true" : "false");
+  if(on) sxOpen.add(h.dataset.sxt); else sxOpen.delete(h.dataset.sxt);
+});
+document.addEventListener("keydown", e => { const h = e.target && e.target.closest && e.target.closest("[data-sxt]"); if(h && e.target === h && (e.key === "Enter" || e.key === " ")){ e.preventDefault(); h.click(); } });
+
 const epT = s => { const n = String((s && s.note) || ""); if(n.charAt(0) !== "§") return ""; return n.slice(1).split("\n")[0].trim(); };
 const epN = s => { const n = String((s && s.note) || ""); if(n.charAt(0) !== "§") return n; const i = n.indexOf("\n"); return i < 0 ? "" : n.slice(i+1); };
 const covNet = () => { try{ if(localStorage.getItem("lifeos-covnet") === "0") return false; }catch(e){} try{ if(navigator.connection && navigator.connection.saveData) return false; }catch(e){} return true; };
@@ -2274,7 +2318,7 @@ const lfPal = ["#4C6B47","#6F9068","#97B48E","#C9D6C2","#DDE6D8"];
 const lfKL = {book:"کتاب", podcast:"پادکست", film:"فیلم", series:"سریال", dish:"غذا"};
 const ymTxt = x => { const j = parseJ(x); if(!j || !j.y) return ""; return j.m ? `${MONTHS[j.m-1]} ${FA(j.y)}` : FA(j.y); };
 const ymKey = x => { const j = parseJ(x); return j && j.y ? j.y*100 + (j.m||0) : 0; };
-const cutTx = (t, n) => { t = String(t||"").trim(); return t.length>n ? t.slice(0,n).trim()+"…" : t; };
+const cutTx = (t, n) => { t = String(rtPlain(t)||"").trim(); return t.length>n ? t.slice(0,n).trim()+"…" : t; };
 function miniCover(t){ const c = COVERS[hashStr(t||"") % COVERS.length]; return `<div class="cover sm" style="--cbg:${c[0]};--cfg:${c[1]}"><div><div class="ct" style="font-size:11px">${esc(ctTitle(t))}</div><div class="cl"></div></div></div>`; }
 function lifeItems(){
   const out = [];
@@ -2404,10 +2448,10 @@ function lifeStory(){
     if(e.b){
       const b = e.b, mn = notesOf(b.id,"mood")[0];
       if(mn && mn.text) P(cutTx(mn.text, 1500));
-      if(b.summary){ P("خلاصه", 3); P(b.summary); }
-      if(b.apply){ P("کاربردش در زندگی‌ام", 3); P(b.apply); }
+      if(b.summary){ P("خلاصه", 3); P(rtPlain(b.summary)); }
+      if(b.apply){ P("کاربردش در زندگی‌ام", 3); P(rtPlain(b.apply)); }
       const qs = notesOf(b.id,"quote");
-      if(qs.length){ P(isScr(b) ? "دیالوگ‌های ماندگار" : "جمله‌های ماندگار", 3); qs.forEach(n => { P("«"+n.text+"»", 0, 1); if(n.why) P(n.why); }); }
+      if(qs.length){ P(isScr(b) ? "دیالوگ‌های ماندگار" : "جمله‌های ماندگار", 3); qs.forEach(n => { P("«"+n.text+"»", 0, 1); if(n.why) P(rtPlain(n.why)); }); }
     } else if(e.words) P(e.words);
   });
   if(lfInc.trend){
@@ -3005,6 +3049,13 @@ function openEvent(e0, dateKey){
 }
 
 /* ---------- ثبت چرخه ---------- */
+function askCycle(k){
+  if(!k || k > todayStr() || cycles().some(c => c.date === k)) return;
+  setTimeout(() => {
+    const f = sheet(`<h3>اولین روز دوره؟</h3><div class="note">${fmtJ(k)} را در «ثبت دوره» هم ثبت کنم تا پیش‌بینی‌ها درست حساب شوند؟</div><div class="row"><div style="display:flex;gap:8px"><button class="btn pri" type="submit">بله، ثبت کن</button><button class="btn sec" type="button" data-close>نه، فقط استیکر</button></div></div>`);
+    f.onsubmit = e => { e.preventDefault(); closeLayer(); calItem("cycle", {id:"cy" + k.split("-").join(""), date:k, note:""}); toast("ثبت شد"); };
+  }, 250);
+}
 function openCycle(){
   const cs = cycStats(), list = cs.list.slice(-8).reverse();
   const rows = list.map(d => { const i = cs.list.indexOf(d), id = (cycles().find(c => c.date===d) || {}).id; return `<div class="cy-h"><span>${fmtJ(d)}<small>${i>0 ? FA(dayGap(cs.list[i-1], d))+" روز بعد از ثبت قبلی" : "اولین ثبت"}</small></span><button type="button" class="btn danger sm" data-cydel="${esc(id||"")}">حذف</button></div>`; }).join("");
@@ -3292,7 +3343,7 @@ document.addEventListener("keydown", ev => {
 /* ---------- استیکرهای تقویم ---------- */
 const STK = [["🎂","تولد","#F6C9D6"],["🎉","جشن","#F7DDA0"],["🎁","هدیه","#F3C0C8"],["💐","گل","#F2C4DC"],["💍","سالگرد","#E9D5F2"],["❤️","عشق","#F5B8BF"],["👨‍👩‍👧","خانواده","#F7D3A8"],["🥂","مهمانی","#F5E1A4"],
 ["✈️","سفر","#C4DDF3"],["🌴","مرخصی","#BFE6D0"],["🏠","کار در خانه","#D7E4CF"],["🏖️","ساحل","#F8E3A8"],["⛰️","طبیعت","#C6E2C8"],["🚗","جاده","#CBD8E8"],["🏕️","کمپ","#CDE5C2"],["🎬","فیلم","#D9CBEF"],
-["💊","دارو","#C9E5E1"],["🩺","دکتر","#C6E3EE"],["🏋️","ورزش","#D5E6C0"],["🧘","آرامش","#DCD0F0"],["💧","آب","#C2E0F5"],["🛌","استراحت","#CFD6F0"],
+["🩸","شروع پریود","#F6D3D6"],["💊","دارو","#C9E5E1"],["🩺","دکتر","#C6E3EE"],["🏋️","ورزش","#D5E6C0"],["🧘","آرامش","#DCD0F0"],["💧","آب","#C2E0F5"],["🛌","استراحت","#CFD6F0"],
 ["📌","مهم","#F7C9C0"],["💼","کار","#D6D2C4"],["📚","مطالعه","#E3D3B8"],["🎓","امتحان","#D3DCF3"],["📝","نوشتن","#F3E6B0"],["💡","ایده","#F8EBA0"],
 ["☕","قهوه","#E5D0BC"],["🍰","شیرینی","#F6D3DC"],["🍕","بیرون","#F7DDB4"],["🛒","خرید","#D2E6C8"],["🍳","آشپزی","#F8E0B0"],
 ["😊","خوش","#F8E7A6"],["🥰","عالی","#F7C8D6"],["😴","خسته","#D4D9EE"],["🤒","بیمار","#D6E3C6"],["🌧️","بارانی","#C8D9EA"],["🌙","شب","#D2CCEE"],
@@ -3313,7 +3364,7 @@ document.addEventListener("click", ev => {
   const t = ev.target.closest("[data-stk],[data-stkpick],[data-stkdel]"); if(!t) return;
   const d = t.dataset;
   if(d.stk) openStk(d.stk);
-  else if(d.stkpick){ const k = d.stkk; closeLayer(); calItem("sticker", {id:"st"+k.split("-").join(""), date:k, s:d.stkpick}); }
+  else if(d.stkpick){ const k = d.stkk; closeLayer(); calItem("sticker", {id:"st"+k.split("-").join(""), date:k, s:d.stkpick}); if(d.stkpick === "🩸") askCycle(k); }
   else if(d.stkdel){ closeLayer(); calDel("sticker", d.stkdel); }
 });
 /* ---------- یک سال پیش در چنین روزی ---------- */
@@ -3399,7 +3450,7 @@ function renderLib(){
     </div>
     <div class="lduo">${todayReadHTML()}${qotdHTML()}</div>
     ${todayWatchHTML()}
-    ${otd.length?`<section class="card otd"><div class="qk">در چنین روزی</div>${otd.slice(0,2).map(o=>`<div class="otd-i"><b>${FA(o.ago)} سال پیش</b>، ${o.n.type==="quote"?"این جمله را از":"درباره‌ی"} «${esc(o.b.title)}» نوشتی: <span>${esc(String(o.n.text||"").slice(0,140))}${String(o.n.text||"").length>140?"…":""}</span></div>`).join("")}</section>`:""}
+    ${otd.length?`<section class="card otd"><div class="qk">در چنین روزی</div>${otd.slice(0,2).map(o=>`<div class="otd-i"><b>${FA(o.ago)} سال پیش</b>، ${o.n.type==="quote"?"این جمله را از":"درباره‌ی"} «${esc(o.b.title)}» نوشتی: <span>${esc(rtPlain(o.n.text).slice(0,140))}${rtPlain(o.n.text).length>140?"…":""}</span></div>`).join("")}</section>`:""}
     <div class="seg libtabs" role="tablist" aria-label="نما">${[["shelf","قفسه"],["watch","تماشا"],["timeline","فصل‌های زندگی"],["wrap","مرور سال"]].map(([k,t])=>`<button data-libtab="${k}" aria-pressed="${libTab===k}">${t}</button>`).join("")}</div>
     <div id="libbody"></div>`;
   const body = $("#libbody");
@@ -3476,7 +3527,7 @@ function renderTimeline(el){
   const block = (title, sub, note, list, c) => `
     <div class="ch"><div class="ch-dot"></div>
       <div class="ch-h"><div><h3>${esc(title)}</h3>${sub?`<div class="sub">${sub}</div>`:""}</div>${c?`<button class="mini" data-editch="${c.id}" aria-label="ویرایش فصل">${PENCIL}</button>`:""}</div>
-      ${note?`<p class="ch-note">${esc(note)}</p>`:""}
+      ${note?`<div class="ch-note">${rtHTML(note)}</div>`:""}
       ${list.length?`<div class="ch-books">${list.map(b=>`<button class="ch-b" data-book="${b.id}">${coverHTML(b,"sm")}<span>${esc(b.title)}</span></button>`).join("")}</div>`:`<p class="prompt">هنوز کتابی به این فصل وصل نشده. در صفحه‌ی ویرایش هر کتاب، فصل را انتخاب کن.</p>`}
     </div>`;
   let html = `<div class="tl-head"><p class="prompt">فصل‌های زندگی‌ات را تعریف کن و هر کتاب را به فصلش وصل کن؛ این صفحه می‌شود قصه‌ی تو با کتاب‌ها.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="chip-btn" data-addch>+ فصل تازه</button><button class="btn sec" data-export>ساخت «کتاب زندگی من»</button></div></div><div class="chline">`;
@@ -3580,24 +3631,24 @@ function renderBook(el, b){
         </div>
       </div>
       ${p.total?`<div class="track"><i style="width:${p.pct*100}%"></i><span style="inset-inline-start:${p.pct*100}%"></span></div>`:""}
-      ${st.ss.length?`<div class="sess">${st.ss.slice(0, sessShow[b.id]||6).map(s=>`<div class="sitem"><div class="srow"><span>${s.date?fmtJ(s.date):"—"}</span><span>${isEp(b)?(num(s.to)-num(s.from)>1?`${u} ${FA(num(s.from)+1)} تا ${FA(num(s.to))}`:`${u} ${FA(num(s.to))}`):`ص ${FA(num(s.from))} تا ${FA(num(s.to))}`}</span><span>${num(s.minutes)?`${FA(num(s.minutes))} دقیقه`:""}</span><button class="mini" data-editsess="${s.id}" aria-label="ویرایش جلسه">${PENCIL}</button></div>${epT(s)?`<div class="sess-t">${esc(epT(s))}</div>`:""}${epN(s)?`<div class="snote">${esc(epN(s))}</div>`:""}</div>`).join("")}${st.ss.length>(sessShow[b.id]||6)?`<button type="button" class="ghost sess-more" data-sessmore="${b.id}">نمایش ${FA(Math.min(20,st.ss.length-(sessShow[b.id]||6)))} جلسه‌ی بعدی · ${FA(st.ss.length-(sessShow[b.id]||6))} مانده</button>`:""}${(sessShow[b.id]||6)>6?`<button type="button" class="ghost sess-more" data-sessless="${b.id}">فقط ۶ جلسه‌ی آخر</button>`:""}</div>`:""}
+      ${st.ss.length?sessListHTML(b, st, u):""}
     </section>`}
 
     <div class="bk-grid">
       <section class="card"><div class="card-head"><h2>خلاصه</h2><button class="mini" data-editfield="summary" aria-label="نوشتن خلاصه">${PENCIL}</button></div>
-        ${b.summary?`<p class="prose">${esc(b.summary)}</p>`:`<p class="prompt">با کلمات خودت بنویس درباره‌ی چه بود. چند خط کافی است.</p>`}</section>
+        ${b.summary?`<div class="prose">${rtHTML(b.summary)}</div>`:`<p class="prompt">با کلمات خودت بنویس درباره‌ی چه بود. چند خط کافی است.</p>`}</section>
       <section class="card"><div class="card-head"><h2>کاربرد در زندگیم</h2><button class="mini" data-editfield="apply" aria-label="نوشتن کاربرد">${PENCIL}</button></div>
-        ${b.apply?`<p class="prose">${esc(b.apply)}</p>`:`<p class="prompt">چه چیزی از آن را در زندگی‌ات به کار بستی یا می‌خواهی ببندی؟</p>`}</section>
+        ${b.apply?`<div class="prose">${rtHTML(b.apply)}</div>`:`<p class="prompt">چه چیزی از آن را در زندگی‌ات به کار بستی یا می‌خواهی ببندی؟</p>`}</section>
       <section class="card wide"><div class="card-head"><div><h2>${isScr(b)?"حال بعد از تماشا":"حال و هوای آن روزها"}</h2><div class="sub">${isScr(b)?"بعد از دیدن، حالت و هر چه در ذهنت ماند":"هر بار که خواندی، حالت و هر چه در ذهنت بود"}</div></div><button class="chip-btn" data-addnote="mood">+ یادداشت</button></div>
-        ${moods.length?`<div class="tl">${moods.map(n=>`<div class="ent"><div class="eh">${n.mood!==""&&n.mood!=null&&MOODS[+n.mood]?MOOD_SVG(+n.mood)+`<span>${MOODS[+n.mood][0]}</span>`:""}<span>${n.date?fmtJ(n.date):"بدون تاریخ"}</span><button class="mini" data-editnote="${n.id}" aria-label="ویرایش یادداشت">${PENCIL}</button></div>${n.text?`<p>${esc(n.text)}</p>`:""}</div>`).join("")}</div>`
+        ${moods.length?`<div class="tl">${moods.map(n=>`<div class="ent"><div class="eh">${n.mood!==""&&n.mood!=null&&MOODS[+n.mood]?MOOD_SVG(+n.mood)+`<span>${MOODS[+n.mood][0]}</span>`:""}<span>${n.date?fmtJ(n.date):"بدون تاریخ"}</span><button class="mini" data-editnote="${n.id}" aria-label="ویرایش یادداشت">${PENCIL}</button></div>${n.text?`<div class="rtp">${rtHTML(n.text)}</div>`:""}</div>`).join("")}</div>`
           :`<p class="prompt">${isScr(b)?"مثلاً: «بعد از دیدنش تا دیروقت بیدار ماندم و حالم…». برای چیزهایی که قبلاً دیده‌ای هم می‌توانی تاریخ گذشته بگذاری.":"مثلاً: «این کتاب را شب‌ها روی بالکن می‌خواندم و حالم…». برای کتاب‌های قدیمی هم می‌توانی تاریخ گذشته بگذاری."}</p>`}</section>
       <section class="card wide"><div class="card-head"><div><h2>${isScr(b)?"دیالوگ‌های ماندگار":"جمله‌های ماندگار"}</h2><div class="sub">${isScr(b)?"دیالوگ‌هایی که به دلت نشست":"جمله‌هایی که به دلت نشست"}</div></div><button class="chip-btn" data-addnote="quote">+ ${isScr(b)?"دیالوگ":"جمله"}</button></div>
-        ${quotes.length?`<div class="quotes">${quotes.map(n=>`<figure class="q" style="margin:0"><blockquote>${esc(n.text)}</blockquote>${n.why?`<div class="why">${esc(n.why)}</div>`:""}<div class="qf"><span style="display:flex;gap:12px;flex-wrap:wrap">${n.page?`<span>${(isPod(b)||isScr(b))?"دقیقه‌ی":"صفحه‌ی"} ${esc(n.page)}</span>`:""}${n.date?`<span>${fmtJ(n.date)}</span>`:""}</span><span><button class="mini" data-qcard="${n.id}" aria-label="کارت جمله"><svg class="i" viewBox="0 0 24 24" style="width:16px;height:16px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg></button><button class="mini" data-editnote="${n.id}" aria-label="ویرایش جمله">${PENCIL}</button></span></div></figure>`).join("")}</div>`
+        ${quotes.length?`<div class="quotes">${quotes.map(n=>`<figure class="q" style="margin:0"><blockquote>${esc(n.text)}</blockquote>${n.why?`<div class="why">${rtHTML(n.why)}</div>`:""}<div class="qf"><span style="display:flex;gap:12px;flex-wrap:wrap">${n.page?`<span>${(isPod(b)||isScr(b))?"دقیقه‌ی":"صفحه‌ی"} ${esc(n.page)}</span>`:""}${n.date?`<span>${fmtJ(n.date)}</span>`:""}</span><span><button class="mini" data-qcard="${n.id}" aria-label="کارت جمله"><svg class="i" viewBox="0 0 24 24" style="width:16px;height:16px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg></button><button class="mini" data-editnote="${n.id}" aria-label="ویرایش جمله">${PENCIL}</button></span></div></figure>`).join("")}</div>`
           :`<p class="prompt">${isScr(b)?"دیالوگی را که می‌خواهی سال‌ها بعد هم بخوانی اینجا نگه دار. دقیقه‌ی صحنه را هم می‌توانی بنویسی.":"جمله‌ای را که می‌خواهی سال‌ها بعد هم بخوانی اینجا نگه دار. می‌توانی از صفحه‌ی کتاب عکس بگیری تا متنش خودکار خوانده شود."}</p>`}</section>
       <section class="card"><div class="card-head"><h2>${isScr(b)?"خاطره‌ی این تماشا":"خاطره‌ی این کتاب"}</h2><button class="mini" data-editbook="${b.id}" aria-label="ویرایش خاطره">${PENCIL}</button></div>
         ${memory.length?`<div class="facts" style="flex-direction:column;gap:6px">${memory.map(m=>`<span>${m}</span>`).join("")}</div>`:`<p class="prompt">چه کسی معرفی‌اش کرد؟ هدیه بود یا خودت خریدی؟ کجا می‌خواندی‌اش؟</p>`}</section>
       <section class="card letter"><div class="card-head"><h2>نامه‌ای به آینده</h2><button class="mini" data-editfield="letter" aria-label="نوشتن نامه">${PENCIL}</button></div>
-        ${b.letter?`<p class="prose serif">${esc(b.letter)}</p>`:`<p class="prompt">«اگر روزی این کتاب را خواندی، می‌خواهم بدانی…». برای خودِ آینده‌ات یا برای کسی که دوستش داری.</p>`}</section>
+        ${b.letter?`<div class="prose serif">${rtHTML(b.letter)}</div>`:`<p class="prompt">«اگر روزی این کتاب را خواندی، می‌خواهم بدانی…». برای خودِ آینده‌ات یا برای کسی که دوستش داری.</p>`}</section>
     </div>`;
   renderTimerBar();
 }
@@ -3653,7 +3704,8 @@ function sheet(html){
   const f = $("#sf2");
   f.addEventListener("click", e => { const t=e.target.closest("button"); if(!t) return; if(t.dataset.dptoday) setDP(t.dataset.dptoday, todayStr()); if(t.dataset.dpclear) setDP(t.dataset.dpclear, ""); });
   f.querySelectorAll("[data-close]").forEach(x=>x.onclick=closeLayer);
-  if(f.querySelector("textarea")){ f.classList.add("fsheet"); setTimeout(growAll, 60); }
+  if(f.querySelector("textarea,.rtw")){ f.classList.add("fsheet"); setTimeout(growAll, 60); }
+  f.addEventListener("click", e => { const b = e.target.closest("[data-rt]"); if(!b) return; const w = b.closest(".rtw"); if(w) rtAct(b, w.querySelector(".rte"), ""); });
   try{ draftBind(f); }catch(e){}
   return f;
 }
@@ -3927,9 +3979,9 @@ function openBook(b){
 function openField(b, field){
   const T = {summary:["خلاصه","این کتاب درباره‌ی… بود. مهم‌ترین ایده‌اش برای من…"], apply:["کاربرد در زندگیم","از وقتی این کتاب را خواندم…"], letter:["نامه‌ای به آینده","اگر روزی این کتاب را خواندی، می‌خواهم بدانی…"]}[field];
   const f = sheet(`<h3>${T[0]}</h3><div class="note">${esc(b.title)}</div>
-    <label class="field"><textarea id="fd-t" class="big ${field==="letter"?"serif":""}" maxlength="40000" placeholder="${T[1]}">${esc(b[field]||"")}</textarea></label>
+    <div class="field">${rtBox("fd-t", b[field], T[1], 220)}</div>
     <div class="row"><button class="btn pri" type="submit">ذخیره</button><button class="btn sec" type="button" data-close>انصراف</button></div>`);
-  f.onsubmit = e => { e.preventDefault(); const v=$("#fd-t").value.trim(); closeLayer(); saveItemLocal("book", {...b, [field]: v}); toast("ذخیره شد"); };
+  f.onsubmit = e => { e.preventDefault(); const v=rtVal($("#fd-t")).trim(); closeLayer(); saveItemLocal("book", {...b, [field]: v}); toast("ذخیره شد"); };
   setTimeout(()=>$("#fd-t").focus(), 30);
 }
 
@@ -3945,7 +3997,7 @@ function openSession(b, s, minutes){
     ${P?`<label class="field">عنوان ${U} (اختیاری)<input type="text" id="ss-et" maxlength="120" value="${esc(epT(s))}" placeholder="مثلاً: گفت‌وگو درباره‌ی …"></label>`:""}
     <div class="two"><label class="field">${P?"مدت (دقیقه، اختیاری)":"مدت (دقیقه)"}<input type="number" id="ss-min" min="0" value="${esc(s.minutes||"")}"></label><div></div></div>
     <div class="field">تاریخ${datePicker("ss-date", s.date)}</div>
-    <label class="field">یادداشت کوتاه (اختیاری)<textarea id="ss-note" maxlength="6000" style="min-height:110px">${esc(epN(s))}</textarea></label>
+    <div class="field">یادداشت کوتاه (اختیاری)${rtBox("ss-note", epN(s), "", 110)}</div>
     <span class="err" id="ss-err"></span>
     <div class="row"><div style="display:flex;gap:8px"><button class="btn pri" type="submit">ذخیره</button><button class="btn sec" type="button" data-close>انصراف</button></div>${isNew?"":`<button class="btn danger" type="button" id="ss-del">حذف</button>`}</div>`);
   const del = $("#ss-del");
@@ -3954,7 +4006,7 @@ function openSession(b, s, minutes){
     e.preventDefault();
     const from = num($("#ss-from").value), to = num($("#ss-to").value);
     if(!to || to < from){ $("#ss-err").textContent = P?`شماره‌ی ${U} را درست وارد کن.`:"صفحه‌ای را که به آن رسیدی وارد کن (بزرگ‌تر از صفحه‌ی شروع)."; return; }
-    Object.assign(s, {from:String(from), to:String(to), minutes: String(num($("#ss-min").value)||""), date: readDP("ss-date"), note: (P && $("#ss-et") && $("#ss-et").value.trim() ? "§" + $("#ss-et").value.trim().split("\n").join(" ") + "\n" : "") + $("#ss-note").value.trim()});
+    Object.assign(s, {from:String(from), to:String(to), minutes: String(num($("#ss-min").value)||""), date: readDP("ss-date"), note: (P && $("#ss-et") && $("#ss-et").value.trim() ? "§" + $("#ss-et").value.trim().split("\n").join(" ") + "\n" : "") + rtVal($("#ss-note")).trim()});
     closeLayer(); saveItemLocal("session", s);
     const bk = {...books().find(x=>x.id===b.id)}, total = num(bk.pages);
     const newCur = Math.max(num(bk.current), to);
@@ -3982,10 +4034,10 @@ function openNote(b, type, n){
       ${P?"":`<div class="ocr"><input type="file" id="nt-file" accept="image&#47;*" hidden><button type="button" class="btn sec" id="nt-ocr"><svg class="i" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M8 10h8M8 14h5"/></svg>خواندن جمله از عکس صفحه</button><span class="note" id="nt-ocr-s">عکس واضح و صاف بهتر خوانده می‌شود. بعد متن را مرتب کن.</span></div>`}
       <label class="field">${isScr(b)?"متن دیالوگ":"متن جمله"}<textarea id="nt-text" maxlength="5000" placeholder="جمله را همان‌طور که هست بنویس">${esc(n.text)}</textarea></label>
       <div class="two"><label class="field">${P?"دقیقه (مثلاً ۱۲:۳۰)":"صفحه (اختیاری)"}<input type="text" id="nt-page" maxlength="12" value="${esc(n.page||"")}"></label><div></div></div>
-      <label class="field">چرا به دلم نشست / کجا به کارم آمد<textarea id="nt-why" maxlength="5000">${esc(n.why||"")}</textarea></label>`
+      <div class="field">چرا به دلم نشست / کجا به کارم آمد${rtBox("nt-why", n.why, "", 90)}</div>`
     : `
       <div class="field">${isScr(b)?"حالم بعد از دیدن":"حالم در آن روزها"}<div class="moods" id="nt-mood">${MOODS.map(([t],i)=>`<button type="button" class="mood" data-bm="${i}" aria-pressed="${i===mood}">${MOOD_SVG(i)}${t}</button>`).join("")}</div></div>
-      <label class="field">یادداشت<textarea id="nt-text" maxlength="10000" placeholder="کجا می‌خواندمش، به چه فکر می‌کردم، زندگی‌ام چه شکلی بود…">${esc(n.text)}</textarea></label>`}
+      <div class="field">یادداشت${rtBox("nt-text", n.text, "کجا می‌خواندمش، به چه فکر می‌کردم، زندگی‌ام چه شکلی بود…", 160)}</div>`}
     <div class="field">تاریخ${datePicker("nt-date", n.date)}</div>
     <span class="err" id="nt-err"></span>
     <div class="row"><div style="display:flex;gap:8px"><button class="btn pri" type="submit">ذخیره</button><button class="btn sec" type="button" data-close>انصراف</button></div>${isNew?"":`<button class="btn danger" type="button" id="nt-del">حذف</button>`}</div>`);
@@ -4009,11 +4061,11 @@ function openNote(b, type, n){
   if(del) del.onclick = () => { if(!del.dataset.sure){ del.dataset.sure="1"; del.textContent="مطمئنی؟ حذف کن"; return; } closeLayer(); deleteItemLocal("note", n.id); toast("حذف شد"); };
   f.onsubmit = e => {
     e.preventDefault();
-    const text = $("#nt-text").value.trim();
+    const text = rtVal($("#nt-text")).trim();
     if(isQ && !text){ $("#nt-err").textContent = "متن جمله را بنویس."; return; }
     if(!isQ && !text && mood<0){ $("#nt-err").textContent = "یک حال انتخاب کن یا چند کلمه بنویس."; return; }
     n.text = text; n.date = readDP("nt-date");
-    if(isQ){ n.page = $("#nt-page").value.trim(); n.why = $("#nt-why").value.trim(); }
+    if(isQ){ n.page = $("#nt-page").value.trim(); n.why = rtVal($("#nt-why")).trim(); }
     else n.mood = mood<0 ? "" : String(mood);
     closeLayer(); saveItemLocal("note", n); toast("ذخیره شد");
   };
@@ -4058,7 +4110,7 @@ function openChapter(c){
     <label class="field">نام فصل<input type="text" id="ch-t" maxlength="80" value="${esc(c.title)}" placeholder="مثلاً سال‌های دانشگاه، اولین کار، خانه‌ی جدید"></label>
     <div class="two"><label class="field">از سال<input type="number" id="ch-from" min="1300" max="1500" value="${esc(c.from||"")}" placeholder="۱۳۹۰"></label>
     <label class="field">تا سال (خالی یعنی تا امروز)<input type="number" id="ch-to" min="1300" max="1500" value="${esc(c.to||"")}"></label></div>
-    <label class="field">چند خط درباره‌ی این دوره<textarea id="ch-note" maxlength="5000" placeholder="آن سال‌ها چه شکلی بودند؟">${esc(c.note||"")}</textarea></label>
+    <div class="field">چند خط درباره‌ی این دوره${rtBox("ch-note", c.note, "آن سال‌ها چه شکلی بودند؟", 110)}</div>
     <span class="err" id="ch-err"></span>
     <div class="row"><div style="display:flex;gap:8px"><button class="btn pri" type="submit">ذخیره</button><button class="btn sec" type="button" data-close>انصراف</button></div>${isNew?"":`<button class="btn danger" type="button" id="ch-del">حذف فصل</button>`}</div>`);
   const del = $("#ch-del");
@@ -4066,7 +4118,7 @@ function openChapter(c){
   f.onsubmit = e => {
     e.preventDefault();
     const t = $("#ch-t").value.trim(); if(!t){ $("#ch-err").textContent = "نام فصل را بنویس."; return; }
-    Object.assign(c, {title:t, from:String(num($("#ch-from").value)||""), to:String(num($("#ch-to").value)||""), note:$("#ch-note").value.trim()});
+    Object.assign(c, {title:t, from:String(num($("#ch-from").value)||""), to:String(num($("#ch-to").value)||""), note:rtVal($("#ch-note")).trim()});
     closeLayer(); saveItemLocal("chapter", c); toast("فصل ذخیره شد");
   };
   setTimeout(()=>$("#ch-t").focus(), 30);
@@ -4930,7 +4982,7 @@ function openStep(x){
     ${steps.length ? `<div class="field">قدم‌ها<div class="khw" id="kx-steps">${steps.map((s,k)=>`<button type="button" class="khwi ${chk.includes(k)?"on":""}" data-k="${k}" role="checkbox" aria-checked="${chk.includes(k)}"><span class="cb">${chk.includes(k)?"✓":""}</span><span class="tx">${esc(s)}</span></button>`).join("")}</div></div>` : ""}
     ${x.tip ? `<div class="kprev"><b style="color:var(--sage-strong)">نکته‌ی سرآشپز</b><br>${esc(x.tip)}</div>` : ""}
     <div class="kxtimer"><span id="kx-tm">۰۰:۰۰</span><div>${[5,10,15,30].map(m=>`<button type="button" class="ghost" data-tm="${m}">${FA(m)} دقیقه</button>`).join("")}<button type="button" class="ghost" data-tm="0">توقف</button></div></div>
-    <label class="field">یادداشت‌های من<textarea id="kx-n" maxlength="6000" placeholder="چه شد؟ چه چیزی را عوض کنم؟">${esc(x.notes||"")}</textarea></label>
+    <div class="field">یادداشت‌های من${rtBox("kx-n", x.notes, "چه شد؟ چه چیزی را عوض کنم؟", 110)}</div>
     <div class="field">نمره‌ی من به این درس${starPick("kx-r", num(x.rating))}</div>
     ${linked.length ? `<div class="note">غذاهای مرتبط در دفترچه: ${linked.map(d=>esc(d.name)).join("، ")}</div>` : ""}
     <div class="row"><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn pri" type="submit">${isDone(x)?"ذخیره":"کامل شد"}</button><button class="btn sec" type="button" data-close>بستن</button><button class="btn sec" type="button" id="kx-edit">ویرایش درس</button></div>${isDone(x)?`<button class="btn danger" type="button" id="kx-undo">برگردان به نشده</button>`:""}</div>`);
@@ -4944,7 +4996,7 @@ function openStep(x){
   f.onsubmit = e => {
     e.preventDefault();
     const was = isDone(x);
-    const o = {id:x.id, checks:chk.slice().sort((a,b)=>a-b).join(","), notes:$("#kx-n").value.trim(), rating:String(getR()||"")};
+    const o = {id:x.id, checks:chk.slice().sort((a,b)=>a-b).join(","), notes:rtVal($("#kx-n")).trim(), rating:String(getR()||"")};
     if(!was) o.done = todayStr();
     closeLayer(); saveItemLocal("cstep", o);
     toast(was ? "ذخیره شد" : "آفرین، درس کامل شد");
@@ -5402,7 +5454,7 @@ function kxDishPage(d){
     ${d.recipe ? `<div class="kacts2" style="margin:6px 0 0"><button class="kgo" data-kxcook>شروع آشپزی تمام‌صفحه</button></div>` : ""}
   ${ings.length ? `<div class="kxh">مواد</div><div class="kxserv"><span>برای</span><button class="kxsb" data-kxsv="-1" aria-label="کمتر">−</button><b>${FA(cur)}</b><button class="kxsb" data-kxsv="1" aria-label="بیشتر">+</button><span>نفر</span>${cur!==base?`<button class="ghost" data-kxsv="0">برگرد به ${FA(base)}</button>`:""}</div>${unitBar()}<ul class="kxing">${ings.map(l=>`${ingLI(l, cur/base)}`).join("")}</ul><p class="note">اندازه‌ها برای راحتی کار گرد می‌شوند.</p>` : ""}
     ${d.recipe ? `<div class="kxh">دستور</div><div class="kxtext">${esc(scaleText(d.recipe, cur/base))}</div>` : (ings.length ? "" : `<p class="prompt">هنوز دستوری ننوشته‌ای؛ با مداد بالا اضافه‌اش کن.</p>`)}
-    ${d.tips ? `<div class="kxh">نکته‌های مخصوص این غذا</div><div class="kxtext">${esc(d.tips)}</div>` : ""}
+    ${d.tips ? `<div class="kxh">نکته‌های مخصوص این غذا</div><div class="kxtext">${rtHTML(d.tips)}</div>` : ""}
   </section>
   <section class="card"><div class="card-head"><h2>دفعه‌هایی که پختم</h2><button class="chip-btn" data-kxrnew>+ ثبت بار پخت</button></div>
     ${rs.length ? rs.map(r => `<button class="kxrun" data-kxrun="${r.id}"><b>${fmtJ(r.date)||"بدون تاریخ"} <span class="kxstar">${num(r.rating)?STAR(num(r.rating)):""}</span></b>
@@ -5421,7 +5473,7 @@ function openDish(d){
     <div class="two"><label class="field">برای چند نفر<input type="number" id="kd-sv" min="1" max="50" value="${esc(d.servings||"")}" placeholder="مثلاً ۴"></label><span></span></div>
     <label class="field">مواد (هر خط یک ماده، اول مقدار و بعد واحد)<textarea id="kd-i" maxlength="4000" placeholder="۵۰۰ گرم گوشت&#10;۲ عدد پیاز&#10;۱&#47;۲ لیوان روغن&#10;نمک">${esc(d.ingredients||"")}</textarea></label>
     <label class="field">دستور و مراحل<textarea id="kd-r" maxlength="8000" placeholder="مراحل پخت">${esc(d.recipe||"")}</textarea></label>
-    <label class="field">نکته‌های مخصوص این غذا<textarea id="kd-t" maxlength="6000" placeholder="مثلاً پیاز را کم‌تر تفت بده؛ نمک را آخر بزن">${esc(d.tips||"")}</textarea></label>
+    <div class="field">نکته‌های مخصوص این غذا${rtBox("kd-t", d.tips, "مثلاً پیاز را کم‌تر تفت بده؛ نمک را آخر بزن", 100)}</div>
     <label class="kxchk"><input type="checkbox" id="kd-f" ${d.fav==="1"?"checked":""}> از غذاهای محبوبم</label>
     <span class="err" id="kd-err"></span>
     <div class="row"><div style="display:flex;gap:8px"><button class="btn pri" type="submit">${isNew?"افزودن":"ذخیره"}</button><button class="btn sec" type="button" data-close>انصراف</button></div>${isNew?"":`<button class="btn danger" type="button" id="kd-del">حذف غذا</button>`}</div>`);
@@ -5430,7 +5482,7 @@ function openDish(d){
   f.onsubmit = e => {
     e.preventDefault();
     const n = $("#kd-n").value.trim(); if(!n){ $("#kd-err").textContent = "نام غذا را بنویس."; return; }
-    Object.assign(d, {name:n, cat:$("#kd-c").value, stepId:$("#kd-s").value, recipe:$("#kd-r").value.trim(), tips:$("#kd-t").value.trim(), ingredients:$("#kd-i").value.trim(), servings:String(num($("#kd-sv").value)||""), fav:$("#kd-f").checked?"1":""});
+    Object.assign(d, {name:n, cat:$("#kd-c").value, stepId:$("#kd-s").value, recipe:$("#kd-r").value.trim(), tips:rtVal($("#kd-t")).trim(), ingredients:$("#kd-i").value.trim(), servings:String(num($("#kd-sv").value)||""), fav:$("#kd-f").checked?"1":""});
     closeLayer(); saveItemLocal("dish", d); toast(isNew?"غذا اضافه شد":"ذخیره شد");
   };
   setTimeout(()=>$("#kd-n").focus(), 30);
